@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learn English with Paul and More (LEWP+)</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+        @import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css');
+
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #3498db;
+            --light-color: #f8f9fa;
+            --dark-color: #2980b9;
+            --accent-color: #25d366;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--light-color);
+            color: var(--primary-color);
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary-color), var(--dark-color));
+            color: #fff;
+            padding: 30px 20px;
+            text-align: center;
+            position: relative;
+        }
+
+        header img {
+            width: 70px;
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            border-radius: 50%;
+        }
+
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.2em;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .section {
+            background-color: #fff;
+            padding: 40px;
+            margin-top: 20px;
+            border-radius: 12px;
+            box-shadow: 0 6px 10px rgba(0,0,0,0.08);
+        }
+
+        .section h2 {
+            font-size: 2em;
+            color: var(--secondary-color);
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        ul li {
+            background: #eef6fb;
+            padding: 15px;
+            margin: 10px 0;
+            border-left: 5px solid var(--secondary-color);
+            border-radius: 6px;
+        }
+
+        .cta-button {
+            display: inline-block;
+            margin: 15px;
+            padding: 15px 25px;
+            background-color: var(--secondary-color);
+            color: #fff;
+            font-weight: bold;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 1.2em;
+            transition: all 0.3s ease;
+        }
+
+        .cta-button:hover {
+            background-color: var(--dark-color);
+            transform: scale(1.05);
+        }
+
+        .pricing-table {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .package {
+            flex: 1;
+            min-width: 260px;
+            background: #fdfdfd;
+            padding: 25px;
+            border-radius: 10px;
+            text-align: center;
+            border: 2px solid var(--secondary-color);
+            transition: transform 0.3s ease;
+        }
+
+        .package:hover {
+            transform: translateY(-5px);
+        }
+
+        .package h3 {
+            font-size: 1.6em;
+        }
+
+        .package .price {
+            font-size: 2.2em;
+            font-weight: bold;
+            color: var(--secondary-color);
+        }
+
+        .guarantee {
+            text-align: center;
+            font-style: italic;
+            margin-top: 15px;
+        }
+
+        .contact-info {
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        .contact-info a {
+            color: var(--secondary-color);
+            text-decoration: none;
+        }
+
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            background: var(--primary-color);
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 768px) {
+            .pricing-table {
+                flex-direction: column;
+            }
+            header img {
+                position: static;
+                margin-bottom: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <img src="https://via.placeholder.com/70" alt="Logo LEWP+">
+    <h1>L'anglais : de l'obstacle à l'opportunité</h1>
+    <p>Maîtrisez l'anglais fonctionnel en 3 mois et transformez votre vie</p>
+</header>
+
+<div class="container">
+
+    <div class="section">
+        <h2><i class="fas fa-lightbulb"></i> Le problème et la solution</h2>
+        <ul>
+            <li>Vous avez l'impression de stagner, même après des années de cours ?</li>
+            <li>Votre manque de confiance vous fait perdre des opportunités professionnelles ?</li>
+            <li>Vous rêvez de voyager sans la barrière de la langue ?</li>
+        </ul>
+        <p style="text-align:center;">🚀 Chez <strong>LEWP+</strong>, nous vous proposons une approche qui donne des résultats rapides et concrets.</p>
+    </div>
+
+    <div class="section">
+        <h2><i class="fas fa-users"></i> Nos Programmes</h2>
+        <h3>👨‍🎓 Adultes</h3>
+        <p>Suivi personnalisé et approche conversationnelle pour parler sans stress.</p>
+        <h3>👩‍🎓 Adolescents</h3>
+        <p>Méthodes interactives et ludiques qui les motivent et accélèrent leur apprentissage.</p>
+    </div>
+
+    <div class="section">
+        <h2><i class="fas fa-star"></i> Pourquoi choisir LEWP+</h2>
+        <ul>
+            <li><strong>Maîtrise Rapide :</strong> Résultats mesurables en <strong>3 mois</strong>.</li>
+            <li><strong>Opportunités :</strong> Boostez votre carrière avec un anglais fluide.</li>
+            <li><strong>Liberté :</strong> Voyagez et échangez sans barrière.</li>
+            <li><strong>Suivi Personnalisé :</strong> Petits groupes (max 5 élèves).</li>
+        </ul>
+    </div>
+
+    <div class="section" id="packages">
+        <h2><i class="fas fa-box-open"></i> Nos Packages</h2>
+        <div class="pricing-table">
+            <div class="package">
+                <h3>Pack Découverte</h3>
+                <p class="price">30 000 F CFA</p>
+                <p><strong>Durée :</strong> 1 mois</p>
+                <ul>
+                    <li>Discussions régulières</li>
+                    <li>Aide grammaire & vocabulaire</li>
+                </ul>
+            </div>
+            <div class="package">
+                <h3>Pack Élite</h3>
+                <p class="price">80 000 F CFA</p>
+                <p><strong>Durée :</strong> 3 mois</p>
+                <ul>
+                    <li>Cours intensifs</li>
+                    <li>Accès illimité aux ateliers</li>
+                    <li>Préparation aux entretiens</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="section" style="background: var(--secondary-color); color:#fff; text-align:center;">
+        <h2>🔥 Offre Limitée</h2>
+        <p>Valable jusqu'au <strong>30 octobre 2025</strong></p>
+        <p><strong>Seulement 5 places par classe</strong></p>
+    </div>
+
+    <div class="section">
+        <h2 style="color: var(--primary-color);"><i class="fas fa-shield-alt"></i> Notre Garantie</h2>
+        <p class="guarantee">Si après avoir suivi le programme vous ne pouvez pas tenir une conversation simple, nous continuons votre formation <strong>gratuitement</strong> !</p>
+    </div>
+
+    <div class="section" style="text-align:center;">
+        <h2 style="color: var(--primary-color);">Prêt à parler anglais ?</h2>
+        <a href="https://wa.me/2250749400276" class="cta-button" style="background: var(--accent-color);"><i class="fab fa-whatsapp"></i> Discuter sur WhatsApp</a>
+        <a href="#packages" class="cta-button">Je m'inscris maintenant</a>
+    </div>
+
+    <div class="contact-info">
+        <p><strong>📞 Contactez-nous :</strong></p>
+        <p>Téléphone : <a href="tel:+2250749400276">(+225) 0749400276</a></p>
+        <p>Email : <a href="mailto:paulephraimmambo@gmail.com">paulephraimmambo@gmail.com</a></p>
+    </div>
+</div>
+
+<footer>
+    <p>© 2025 Learn English with Paul and More (LEWP+). Tous droits réservés.</p>
+</footer>
+
+</body>
+</html>
